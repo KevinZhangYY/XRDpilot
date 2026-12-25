@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/xrdpilot.png" width="100%" alt="XRDpilot · Rietveld refinement for powder XRD with GSAS-II and FullProf">
+</p>
+
 # <img src="docs/assets/mark.svg" width="39" height="30" alt=""> XRDpilot
 
 [Download v0.5.0](https://github.com/KevinZhangYY/XRDpilot/releases/download/v0.5.0/XRDpilot-0.5.0.zip) · [Configuration](pilot.example.toml) · [Manual in Chinese](docs/guide.md) · [简体中文](README.md)

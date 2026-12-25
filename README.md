@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/xrdpilot.png" width="100%" alt="XRDpilot · GSAS-II 与 FullProf 粉末 XRD Rietveld 精修工作台">
+</p>
+
 # <img src="docs/assets/mark.svg" width="39" height="30" alt=""> XRDpilot
 
 [下载 v0.5.0](https://github.com/KevinZhangYY/XRDpilot/releases/download/v0.5.0/XRDpilot-0.5.0.zip) · [安装指南](QUICKSTART.md) · [使用手册](docs/guide.md) · [English](README.en.md)
