@@ -1,0 +1,161 @@
+.stApp {
+  --pilot-font: "Source Han Sans CN", "Noto Sans CJK SC", system-ui, sans-serif;
+  --pilot-rule: color-mix(in srgb, currentColor 16%, transparent);
+  --pilot-wash: color-mix(in srgb, currentColor 4%, transparent);
+  --pilot-ink: light-dark(#087370, #66d6ca);
+  font-family: var(--pilot-font);
+  font-variant-numeric: tabular-nums;
+}
+.stApp :is(h1,h2,h3,p,label,button,input,textarea,.stHtml,[data-baseweb="select"]) {
+  font-family: var(--pilot-font);
+}
+.stApp :is([data-testid="stHeader"],[data-testid="stToolbar"]) {
+  height: 2.4rem; min-height: 0; padding-block: 0;
+}
+.stApp .stMainBlockContainer {padding: 2.6rem clamp(16px,4vw,56px) 2rem; max-width: 1400px}
+.stApp [data-testid="stVerticalBlock"] {gap: 0.6rem}
+.pilot-brand {display:flex; align-items:center; gap: 9px; font-size: 22px; font-weight: 700}
+.pilot-brand span {
+  width: 30px; height: 25px; background: var(--pilot-ink);
+  clip-path: polygon(0 81%,15% 81%,24% 24%,32% 81%,40% 81%,53% 0,62% 81%,68% 81%,78% 41%,87% 81%,100% 81%,100% 93%,80% 93%,78% 75%,75% 93%,54% 93%,52% 55%,47% 93%,24% 93%,23% 72%,21% 93%,0 93%);
+}
+.stApp .stMainBlockContainer:has(.st-key-page > div > [role="tablist"] > [role="tab"]:first-child[aria-selected="true"]) {max-width:1152px}
+.st-key-setup {padding: 1rem 0 .5rem}
+.st-key-setup .pilot-section {
+  font-size: 18px; font-weight: 600; margin:0; padding: 0 0 .67rem; line-height:1.5
+}
+.st-key-setup .file-label {
+  display:flex; align-items:baseline; justify-content:space-between; gap:.6rem;
+  font-size:15px; padding-top: .4rem
+}
+.file-label b {font-weight:500}
+.file-label span,.st-key-setup [data-testid="stCaptionContainer"] p {
+  font-size:13px; color:light-dark(#506679,#a7bac9);
+}
+.st-key-setup [data-testid="stFileUploaderDropzone"] {
+  padding: .85rem; min-height: 94px; display:flex; align-items:center;
+  justify-content:center; flex-direction:row; gap:.6rem;
+  border:1px dashed color-mix(in srgb,var(--pilot-ink) 48%,transparent);
+  background:color-mix(in srgb,var(--pilot-ink) 4%,transparent); border-radius:8px;
+}
+.st-key-setup [data-testid="stFileUploaderDropzone"]:hover {
+  border-color:var(--pilot-ink); background:color-mix(in srgb,var(--pilot-ink) 8%,transparent);
+}
+.st-key-setup [data-testid="stFileUploaderDropzoneInstructions"] {
+  display:flex; flex:0 0 auto; align-items:center; width:auto; font-size:13px; opacity:.8;
+}
+.st-key-setup [data-testid="stFileUploaderDropzoneInstructions"] > * {display:none}
+.st-key-setup [data-testid="stFileUploaderDropzoneInstructions"]::after {content:"或拖放到此处"}
+.st-key-setup [data-testid="stFileUploaderDropzone"] > span > button {
+  font-size:0; padding-inline:14px; color:var(--pilot-ink);
+}
+.st-key-setup [data-testid="stFileUploaderDropzone"] > span > button::after {content:"选择文件"; font:500 14px var(--pilot-font)}
+.st-key-setup [data-testid="stFileUploaderDropzone"] > span > button :is(p,span:not([data-testid="stIconMaterial"])) {font-size:0}
+.st-key-mode [data-testid="stRadio"],.stApp [data-testid="stElementContainer"].st-key-mode {width:100%}
+.st-key-mode [role="radiogroup"] {
+  display:flex; gap:3px; flex-wrap:nowrap; padding:3px; background:var(--pilot-wash);
+  border-radius:8px; border:1px solid var(--pilot-rule)
+}
+.st-key-mode [role="radiogroup"] > label {
+  flex:1; justify-content:center; margin:0; padding:.42rem .2rem; border-radius:5px
+}
+.st-key-mode [role="radiogroup"] > label:has(input:checked) {
+  background:color-mix(in srgb,var(--pilot-ink) 15%,transparent); color:var(--pilot-ink);
+}
+.st-key-mode [role="radiogroup"] > label:has(input:focus-visible) {outline:2px solid var(--pilot-ink)}
+.st-key-mode [role="radiogroup"] > label > div {padding:0}
+.st-key-mode [role="radiogroup"] label > div > div {justify-content:center}
+.st-key-mode [role="radiogroup"] label > div > div > div:first-child:not([data-testid]) {display:none}
+.st-key-mode [role="radiogroup"] > label:has(input:checked) p {color:inherit;font-weight:600}
+.st-key-engines {padding:.3rem 0}
+.engine-label {font-size:14px; margin-right:6px}
+.st-key-runbar {padding-top:1rem; border-top:1px solid var(--pilot-rule)}
+.st-key-runbar [data-testid="stBaseButton-primary"] {min-width:155px; font-weight:600}
+.st-key-runbar [data-testid="stCaptionContainer"] p {font-size:14px}
+.st-key-recent {margin-top:1rem}
+.st-key-recent button {justify-content:flex-start; min-height:2.65rem; padding-inline:.6rem; border-bottom:1px solid var(--pilot-rule)}
+.st-key-recent button:hover {background:var(--pilot-wash)}
+@media (min-width: 710px) {
+  .pilot-brand {position:absolute;top:.56rem;z-index:1}
+  .st-key-page > div > [role="tablist"] {margin-left:180px;gap:30px}
+  .st-key-page > div > [role="tablist"] [role="tab"] p {font-size:15px;font-weight:500}
+  .st-key-setup [data-testid="stColumn"]:last-child:has(.st-key-mode) {position:relative}
+  .st-key-setup [data-testid="stColumn"]:last-child:has(.st-key-mode)::before {
+    content:"";position:absolute;left:-2rem;top:0;bottom:0;border-left:1px solid var(--pilot-rule)
+  }
+}
+@media (max-width: 709px) {
+  .st-key-setup [data-testid="stHorizontalBlock"]:has(.st-key-scan) {flex-direction:column;gap:20px}
+  .st-key-setup [data-testid="stColumn"]:has(.pilot-section) {min-width:100%}
+  .st-key-runbar [data-testid="stButton"], .st-key-runbar button {width:100%}
+}
+.stApp [data-testid="stWidgetLabel"] {margin-bottom: 0.18rem; min-height: 1.3rem}
+.stApp [data-testid="stExpander"] summary {padding-block: .48rem}
+.stApp [data-testid="stMetricValue"] {font-size:clamp(1rem,2vw,1.5rem)}
+.st-key-selection [data-testid="stSelectbox"] {display:grid; grid-template-columns:auto minmax(0,1fr); align-items:center; gap: .6rem}
+.st-key-selection [data-testid="stSelectbox"] > label {flex:0 0 auto; margin:0; width:auto}
+.st-key-selection [data-testid="stSelectbox"] > div {width:100%; min-width:0}
+.stApp [data-baseweb="tab-list"] {gap:clamp(12px, 2.4vw, 32px)}
+.stApp [data-baseweb="tab"] {height: 2.35rem; white-space:nowrap}
+.stApp [data-baseweb="tab-panel"] {padding-top: .6rem}
+.st-key-comparison {container-type:inline-size; container-name: profiles}
+.st-key-comparison [data-testid="stColumn"] [data-testid="stVerticalBlock"] {gap: 3px}
+@container profiles (max-width: 840px) {
+  .st-key-comparison [data-testid="stHorizontalBlock"] {flex-direction: column; gap:.6rem}
+  .st-key-comparison [data-testid="stColumn"] {width:100%; flex:1 1 auto; min-width:100%}
+}
+.pilot-legend, .pilot-legend span, .pilot-score {display:flex; align-items:center}
+.pilot-legend {justify-content:center; gap:clamp(10px, 2.5vw, 32px); font-size:13px}
+.pilot-legend i {width:18px; border-top:2px solid; margin-right:6px}
+.pilot-legend span:first-child i {border: 1.5px solid; border-radius: 50%; width:7px; height:7px}
+.pilot-legend span:nth-child(3) i {border-top-style:dashed}
+.pilot-score {gap: 1rem; flex-wrap:wrap; font-size:13px; line-height:1.5}
+.pilot-score strong {font-size:18px; margin-right:auto; font-weight: 600}
+.pilot-score b {font-size:17px; font-weight: 600; padding-left: .2rem}
+.pilot-score span:first-of-type b {color:var(--pilot-ink)}
+.pilot-table {overflow-x:auto; border-block:1px solid var(--pilot-rule)}
+.pilot-table table {border-collapse:collapse; width:100%; font-size:13px}
+.pilot-table :is(td,th) {border:none; padding:5px 10px; text-align:right; white-space:nowrap; line-height:1.4}
+.pilot-table th {font-weight:500}
+.pilot-table thead {background:var(--pilot-wash)}
+.pilot-table thead th[colspan] {text-align:center; border-left:1px solid var(--pilot-rule); padding-bottom:1px}
+.pilot-table thead tr:nth-child(2) th {font-size:12px; padding-top: 1px}
+.pilot-table th:is([scope=row],[rowspan]) {text-align:left; max-width:min(32vw,260px); overflow:hidden; text-overflow:ellipsis}
+.pilot-table th[scope=row] {font-weight:400}
+.pilot-table tbody tr {border-top:1px solid var(--pilot-rule)}
+.pilot-table tbody td:nth-child(even), .pilot-table thead tr:nth-child(2) th:nth-child(odd) {border-left:1px solid var(--pilot-rule)}
+.pilot-table tbody tr:hover {background:var(--pilot-wash)}
+.pilot-table i {display:inline-block; width:3px; height:13px; vertical-align:middle; margin-right:7px}
+.pilot-warning {font-size:13px; color:light-dark(#8a570b,#e8b86f)}
+.st-key-page:has(.pilot-running) :is(.st-key-setup,.st-key-runbar) {display:none}
+.st-key-page:has(.pilot-running) > div > [role="tablist"] {visibility:hidden}
+.live-score strong {overflow-wrap:anywhere}
+.live-status {
+  font-size:15px; font-weight:500; color:var(--pilot-ink);
+  padding:.5rem .7rem; background:color-mix(in srgb,var(--pilot-ink) 7%, transparent);
+  border-inline-start:3px solid var(--pilot-ink); overflow-wrap:anywhere
+}
+.live-title {display:flex;align-items:center;gap:12px;font-size:13px;min-height:26px;flex-wrap:wrap}
+.live-title b {font-size:15px;font-weight:500;margin-right:auto}
+.live-title .pilot-legend {gap:12px;flex-wrap:wrap}
+.live-title span::before {display:inline-block;vertical-align:middle;margin-right:5px}
+.live-line::before {content:"";border-top:2px solid #219f98;width:16px}
+.live-dot::before {content:"";border:2px solid #db913b;width:9px;height:9px;border-radius:50%}
+.live-log {max-height:320px;overflow:auto}
+.live-log thead {position:sticky;top:0;background:light-dark(#f4f7fa,#1c2834)}
+.live-log :is(th,td) {padding:8px;font-size:14px}
+.live-log :is(th,td):is(:nth-child(2),:nth-child(3)) {text-align:left;white-space:normal;overflow-wrap:anywhere}
+.live-log :is(th,td):nth-child(2) {width:24%;min-width:130px}
+.live-log :is(th,td):nth-child(3) {width:45%;min-width:180px}
+.live-log td:is([data-state="采纳"],[data-state="试算中"]) {color:var(--pilot-ink);font-weight:600}
+.live-log td:is([data-state="回退"],[data-state="失败"]) {color:light-dark(#9a520a,#ffc078)}
+.live-log tbody tr:first-child {background:color-mix(in srgb,var(--pilot-ink) 4%,transparent)}
+.st-key-monitor [data-testid="stVerticalBlock"] {gap:2px}
+@media (max-width: 640px) {
+  .st-key-selection [data-testid="stHorizontalBlock"] {flex-wrap:nowrap; gap: 8px}
+  .st-key-selection [data-testid="stColumn"] {min-width:0}
+  .st-key-selection [data-testid="stSelectbox"] {display:block}
+  .pilot-score {gap:.55rem}
+  .pilot-score :is(strong,b) {font-size:15px}
+  .pilot-table :is(th,td) {padding-inline:5px; font-size:12px}
+}

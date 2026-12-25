@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xrdpilot"
+version = "0.5.0"
+license = {file = "LICENSE"}
+readme = "README.md"
+description = "Local powder diffraction workbench with GSAS-II and FullProf adapters"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "gemmi>=0.7", "matplotlib>=3.8", "streamlit>=1.55", "altair>=5,<7", "pandas>=1.5", "scipy>=1.11", "requests>=2.31"]
+[project.urls]
+Repository = "https://github.com/KevinZhangYY/XRDpilot"
+Documentation = "https://github.com/KevinZhangYY/XRDpilot/blob/main/docs/guide.md"
+Issues = "https://github.com/KevinZhangYY/XRDpilot/issues"
+
+[project.scripts]
+xrdpilot = "xrdpilot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+xrdpilot = ["workbench.css", "pilot.example.toml"]

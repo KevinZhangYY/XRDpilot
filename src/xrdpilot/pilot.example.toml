@@ -1,0 +1,13 @@
+# Use absolute paths. Configure only the engines you use.
+[gsas2]
+python = "/absolute/path/to/gsas-env/bin/python"
+# Folder containing the GSASII package. Use [] if already on sys.path.
+paths = ["/absolute/path/to/GSAS-II"]
+
+[fullprof]
+exe = "/absolute/path/to/fp2k"
+
+# Optional UI defaults for an OpenAI-compatible endpoint. No keys here.
+# [api]
+# base = "https://example.org/v1"
+# model = "your-model"

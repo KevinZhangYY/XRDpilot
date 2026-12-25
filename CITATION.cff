@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite XRDpilot, the external refinement engines used and the sources of structural models."
+title: XRDpilot
+version: 0.5.0
+repository-code: "https://github.com/KevinZhangYY/XRDpilot"
+type: software
+authors:
+  - name: "XRDpilot contributors"
+license: BSD-3-Clause
