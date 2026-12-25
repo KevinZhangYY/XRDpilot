@@ -13,7 +13,7 @@ DIST = ROOT / "dist"
 VERSION = tomllib.loads((ROOT / "pyproject.toml").read_text())["project"]["version"]
 NAME = f"XRDpilot-{VERSION}"
 SHARED = """LICENSE CITATION.cff README.md README.en.md QUICKSTART.md XRDpilot.command
-    docs/guide.md docs/assets/xrdpilot.png docs/assets/demo.png docs/assets/demo-dark.png
+    docs/guide.md docs/assets/mark.svg docs/assets/peaks.png docs/assets/peaks-dark.png
     pilot.example.toml .streamlit/config.toml examples/demo.xy examples/demo.cif""".split()
 MODULES = """__init__ agent benchmark cli codex_cli controls core diagnostics
     events feedback figures live pattern providers screen structure ui workbench workflow
